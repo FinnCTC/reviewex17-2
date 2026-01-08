@@ -1,0 +1,17 @@
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch17\InventoryMaintenanceBinary\InventoryMaintenance\bin\Debug\net7.0-windows\InventoryMaintenance.exe
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch17\InventoryMaintenanceBinary\InventoryMaintenance\bin\Debug\net7.0-windows\InventoryMaintenance.deps.json
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch17\InventoryMaintenanceBinary\InventoryMaintenance\bin\Debug\net7.0-windows\InventoryMaintenance.runtimeconfig.json
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch17\InventoryMaintenanceBinary\InventoryMaintenance\bin\Debug\net7.0-windows\InventoryMaintenance.dll
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch17\InventoryMaintenanceBinary\InventoryMaintenance\bin\Debug\net7.0-windows\InventoryMaintenance.pdb
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch17\InventoryMaintenanceBinary\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.frmInventoryMaint.resources
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch17\InventoryMaintenanceBinary\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.frmNewItem.resources
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch17\InventoryMaintenanceBinary\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.csproj.GenerateResource.cache
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch17\InventoryMaintenanceBinary\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch17\InventoryMaintenanceBinary\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.AssemblyInfoInputs.cache
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch17\InventoryMaintenanceBinary\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.AssemblyInfo.cs
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch17\InventoryMaintenanceBinary\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.csproj.CoreCompileInputs.cache
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch17\InventoryMaintenanceBinary\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.dll
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch17\InventoryMaintenanceBinary\InventoryMaintenance\obj\Debug\net7.0-windows\refint\InventoryMaintenance.dll
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch17\InventoryMaintenanceBinary\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.pdb
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch17\InventoryMaintenanceBinary\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.genruntimeconfig.cache
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch17\InventoryMaintenanceBinary\InventoryMaintenance\obj\Debug\net7.0-windows\ref\InventoryMaintenance.dll
